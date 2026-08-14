@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* Файлдардын жайгашуусу */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Сервер чөйрөсү */
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "esModuleInterop": true,
+
+    /* Чыгуучу файлдар */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Типтерди текшерүү */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}
