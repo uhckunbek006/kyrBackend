@@ -4,7 +4,6 @@ import { PrismaClient, Prisma } from "@prisma/client";
 const router = Router();
 const prisma = new PrismaClient();
 
-// GET /vacancy — бардык вакансияларды алуу
 router.get("/", async (req: Request, res: Response): Promise<void> => {
   try {
     const vacancies = await prisma.vacancy.findMany({
@@ -17,7 +16,6 @@ router.get("/", async (req: Request, res: Response): Promise<void> => {
   }
 });
 
-// GET /vacancy/:id — бир вакансияны алуу
 router.get("/:id", async (req: Request, res: Response): Promise<void> => {
   try {
     const { id } = req.params;
@@ -91,7 +89,6 @@ router.post("/", async (req: Request, res: Response): Promise<void> => {
   }
 });
 
-// DELETE /vacancy/:id — вакансияны өчүрүү
 router.delete("/:id", async (req: Request, res: Response): Promise<void> => {
   try {
     const { id } = req.params;

@@ -7,7 +7,6 @@ export interface AuthRequest extends Request {
   user?: any;
 }
 
-// 1. Токенди текшерүү
 export function authenticateToken(
   req: AuthRequest,
   res: Response,
@@ -31,7 +30,6 @@ export function authenticateToken(
   });
 }
 
-// 2. Админдикти текшерүү
 export function requireAdmin(
   req: AuthRequest,
   res: Response,
